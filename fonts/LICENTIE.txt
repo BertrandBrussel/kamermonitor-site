@@ -1,0 +1,6 @@
+De lettertypen in deze map zijn vrij te gebruiken en te verspreiden onder de SIL Open Font License 1.1 (https://openfontlicense.org).
+- Atkinson Hyperlegible Next en Atkinson Hyperlegible Mono: Copyright 2020-2024 The Atkinson Hyperlegible Next Project Authors (Braille Institute of America, Inc.)
+- Newsreader: Copyright 2020 The Newsreader Project Authors (Production Type)
+De bestanden zijn de variabele woff2-uitsneden (Latijns schrift) zoals Google Fonts ze uitlevert; Newsreader is verkleind tot de tekens en
+gewichten die de kop gebruikt (bestandsnaam newsreader-kop). Ze staan hier zodat de site geen
+verzoeken naar andere partijen doet.

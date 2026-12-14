@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kamermonitor · Toezeggingen aan de Tweede Kamer (versie 1)</title>
+<meta name="claude:search" content="Zoekpagina voor toezeggingen van ministers en staatssecretarissen aan de Tweede Kamer, juni tot en met november 2026. Je zoekt op onderwerp, naam of nummer en klapt een belofte open om te zien welke regeringsbrief erover gaat, met de zin letterlijk uit die brief. Eén vraag, een groot zoekveld en drie voorbeelden bovenaan, daaronder de lijst; een tweede scherm legt de werkwijze uit. Een soort toezeggingentracker of parlementaire monitor.">
+<meta name="description" content="Wat beloofde de regering aan de Tweede Kamer, en welke brief ging erover? Zoek in 877 toezeggingen uit debatten van juni tot en met november 2026.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%2315191c'/%3E%3Crect x='6' y='18' width='20' height='7' fill='%23ffe36e'/%3E%3Crect x='6' y='8' width='14' height='4' fill='%23f4f5f1'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/atkinson-next-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/newsreader-kop.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+/* Eén kolom, links uitgelijnd. Eerste scherm: de vraag, het zoekveld, drie voorbeelden. Daaronder de lijst.
+   De markeerstift (onder de vraag, achter het zoekveld en op elk letterlijk citaat) is het enige felle element. */
+@font-face { font-family: 'Atkinson Next'; src: url(fonts/atkinson-next-latin.woff2) format('woff2'); font-weight: 200 800; font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD }
+@font-face { font-family: 'Atkinson Next'; src: url(fonts/atkinson-next-latin-ext.woff2) format('woff2'); font-weight: 200 800; font-display: swap;
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF }
+@font-face { font-family: 'Atkinson Mono'; src: url(fonts/atkinson-mono-latin.woff2) format('woff2'); font-weight: 200 800; font-display: swap }
+@font-face { font-family: 'Newsreader Kop'; src: url(fonts/newsreader-kop.woff2) format('woff2'); font-weight: 400 600; font-display: swap }
+:root {
+  --papier: #f4f5f1; --vlak: #ffffff; --inkt: #15191c; --zacht: #57616a; --lijn: #d6dad3; --marker: #ffe36e; --marker-rand: #c9a500; --schaduw: #ffe36e;
+  --r0: #1f6b3a; --r0b: #e1f0e5; --r1: #275a8c; --r1b: #e2ecf6; --r2: #8a5a00; --r2b: #f6ecd6; --r3: #9a3d12; --r3b: #f7e3d8;
+  --r4: #4b5559; --r4b: #e7ebed; --r5: #5d6468; --r5b: #eceeea; --corr: #7a2e5c; --corrb: #f3e2ec;
+  --kop: 'Newsreader Kop', 'Iowan Old Style', 'Palatino Linotype', Georgia, serif;
+  --tekst: 'Atkinson Next', system-ui, -apple-system, 'Segoe UI', sans-serif; --mono: 'Atkinson Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --papier: #121416; --vlak: #1a1d20; --inkt: #eceae4; --zacht: #a3abb0; --lijn: #30363a; --marker: #5a4a00; --marker-rand: #e8c94a; --schaduw: #e8c94a;
+  --r0: #8fd3a5; --r0b: #17301f; --r1: #9cc3ec; --r1b: #172636; --r2: #e8c277; --r2b: #33280f; --r3: #f0a57f; --r3b: #3a2016;
+  --r4: #b9c3c7; --r4b: #232c2f; --r5: #a3abaf; --r5b: #23282b; --corr: #e8a6cc; --corrb: #351a2a; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --papier: #121416; --vlak: #1a1d20; --inkt: #eceae4; --zacht: #a3abb0; --lijn: #30363a; --marker: #5a4a00; --marker-rand: #e8c94a; --schaduw: #e8c94a;
+  --r0: #8fd3a5; --r0b: #17301f; --r1: #9cc3ec; --r1b: #172636; --r2: #e8c277; --r2b: #33280f; --r3: #f0a57f; --r3b: #3a2016;
+  --r4: #b9c3c7; --r4b: #232c2f; --r5: #a3abaf; --r5b: #23282b; --corr: #e8a6cc; --corrb: #351a2a; color-scheme: dark }
+* { box-sizing: border-box }
+html { -webkit-text-size-adjust: 100% }
+body { margin: 0; background: var(--papier); color: var(--inkt); font: 16px/1.5 var(--tekst); padding: 0 max(16px, env(safe-area-inset-right, 0px)) 56px max(16px, env(safe-area-inset-left, 0px)) }
+.wrap { max-width: 860px; margin: 0 auto; display: grid; gap: 36px }
+[hidden] { display: none !important }
+h1, h2, h4 { margin: 0; text-wrap: balance } p { margin: 0 } ul, ol { margin: 0; padding-left: 1.2em; display: grid; gap: 6px }
+a { color: inherit; text-decoration-color: var(--marker-rand); text-decoration-thickness: 2px; text-underline-offset: 3px }
+a:hover { text-decoration-color: currentColor }
+a:focus-visible, button:focus-visible, summary:focus-visible, select:focus-visible { outline: 3px solid var(--marker-rand); outline-offset: 2px }
+.vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap }
+.klein { font-size: .875rem; color: var(--zacht) } .leeg { color: var(--zacht) }
+.dat { font-family: var(--mono); font-size: .8rem; color: var(--zacht); margin-right: 6px; white-space: nowrap }
+
+.top { display: flex; align-items: baseline; gap: 10px 12px; padding: 18px 0 14px; border-bottom: 1px solid var(--lijn) }
+.merk { font-family: var(--kop); font-size: 1.35rem; font-weight: 600; text-decoration: none; letter-spacing: -.01em }
+.proef { font-size: .8rem; color: var(--zacht) } .top nav { margin-left: auto; font-weight: 600; font-size: .95rem; white-space: nowrap }
+main { display: grid; gap: 40px; min-width: 0 }
+
+.held { display: grid; gap: 18px; padding-top: 8px }
+.held h1 { font-family: var(--kop); font-weight: 500; font-size: clamp(2rem, 6.2vw, 3.25rem); line-height: 1.06; letter-spacing: -.02em; max-width: 17em }
+mark { color: inherit; background: linear-gradient(transparent 14%, var(--marker) 14% 90%, transparent 90%); padding: 0 .1em; margin: 0 -.1em;
+  -webkit-box-decoration-break: clone; box-decoration-break: clone }
+.sub { color: var(--zacht); max-width: 58ch }
+.zoekform { display: flex; background: var(--vlak); border: 2px solid var(--inkt); border-radius: 6px; box-shadow: 6px 6px 0 var(--schaduw); max-width: 680px; margin-right: 6px }
+.zoekform:focus-within { outline: 3px solid var(--marker-rand); outline-offset: 2px }
+#zoek { flex: 1; min-width: 0; border: 0; background: transparent; color: var(--inkt); font: inherit; font-size: 1.125rem; padding: 16px 14px; outline: 0; border-radius: 4px 0 0 4px }
+#zoek::placeholder { color: var(--zacht); opacity: 1 }
+.zoekform button { border: 0; background: var(--inkt); color: var(--papier); font: inherit; font-weight: 600; padding: 0 22px; cursor: pointer; border-radius: 0 3px 3px 0 }
+.probeer { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; color: var(--zacht); font-size: .95rem }
+.probeer button, .tekstknop { font: inherit; color: var(--inkt); background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline;
+  text-decoration-color: var(--marker-rand); text-decoration-thickness: 2px; text-underline-offset: 3px }
+.probeer button { padding: 4px 2px }
+
+.kopregel { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 16px }
+.kopregel h2 { font-size: .8rem; font-weight: 700; text-transform: uppercase; letter-spacing: .09em; color: var(--zacht) }
+.kopregel .rechts { margin-left: auto; display: flex; flex-wrap: wrap; gap: 8px }
+.vb, .alles { display: grid; gap: 12px; min-width: 0 }
+.tegels { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px }
+.tegel { display: grid; gap: 8px; align-content: start; justify-items: start; background: var(--vlak); border: 1px solid var(--lijn); border-radius: 6px; padding: 14px;
+  text-decoration: none; min-width: 0 }
+.tegel:hover { border-color: var(--inkt) }
+.twat { font-weight: 600; line-height: 1.35 }
+.tuit { font-size: .9rem; color: var(--zacht) } .tmeta { font-size: .8rem; color: var(--zacht); text-decoration: underline; text-decoration-color: var(--marker-rand); text-decoration-thickness: 2px; text-underline-offset: 3px }
+
+.chip { display: inline-block; font-size: .78rem; font-weight: 700; padding: 2px 9px; border-radius: 999px; white-space: nowrap; line-height: 1.5 }
+.rel-0 { color: var(--r0); background: var(--r0b) } .rel-1 { color: var(--r0); background: transparent; box-shadow: inset 0 0 0 1px var(--r0) }
+.rel-2 { color: var(--r2); background: var(--r2b) } .rel-3 { color: var(--r1); background: var(--r1b) } .rel-4 { color: var(--r3); background: var(--r3b) }
+.rel-5 { color: var(--r4); background: var(--r4b) }
+.aank { color: var(--r2); background: transparent; box-shadow: inset 0 0 0 1px var(--r2) } .corr { color: var(--corr); background: var(--corrb) }
+select { font: inherit; font-size: .9rem; border: 1px solid var(--lijn); background: var(--vlak); color: var(--inkt); border-radius: 6px; padding: 6px 8px; max-width: 100% }
+#tel { font-size: .9rem; color: var(--zacht) }
+
+.lijst { display: grid; gap: 8px; min-width: 0 }
+.kaart { background: var(--vlak); border: 1px solid var(--lijn); border-radius: 6px; min-width: 0 }
+.kaart > details > summary { list-style: none; cursor: pointer; padding: 12px 14px; display: grid; gap: 6px; position: relative }
+.kaart > details > summary::-webkit-details-marker { display: none }
+.rij1 { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; padding-right: 26px }
+.rij1::after { content: ''; position: absolute; right: 16px; top: 17px; width: 8px; height: 8px; border-right: 2px solid var(--zacht); border-bottom: 2px solid var(--zacht); transform: rotate(45deg) }
+.kaart > details[open] > summary .rij1::after { transform: rotate(-135deg); top: 21px }
+.reg { font-size: .82rem; color: var(--zacht) }
+.wat { font-weight: 600; line-height: 1.4; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; max-width: 72ch }
+.kaart > details[open] .wat { display: block }
+.meta { font-size: .82rem; color: var(--zacht); overflow-wrap: anywhere } .nr { font-family: var(--mono); font-size: .8rem }
+.kaart > details[open] > summary { border-bottom: 1px solid var(--lijn) }
+.body { padding: 14px; display: grid; gap: 16px; min-width: 0 }
+.sec { display: grid; gap: 6px; min-width: 0 } .sec p, .sec li { max-width: 72ch; overflow-wrap: anywhere }
+.sec h4 { font-size: .72rem; text-transform: uppercase; letter-spacing: .09em; color: var(--zacht); font-weight: 700 }
+blockquote { margin: 0; padding: 2px 0 2px 12px; border-left: 3px solid var(--marker-rand); max-width: 72ch; overflow-wrap: anywhere }
+q.cit { quotes: '«' '»'; background: var(--marker); padding: 1px 2px; -webkit-box-decoration-break: clone; box-decoration-break: clone }
+.ctx { color: var(--zacht) }
+.uitleg { font-size: .875rem; color: var(--zacht) } .uitleg summary { cursor: pointer; width: fit-content; text-decoration: underline; text-decoration-color: var(--marker-rand);
+  text-decoration-thickness: 2px; text-underline-offset: 3px } .uitleg p { margin-top: 6px }
+.mens { border-left: 3px solid var(--r0); padding-left: 10px }
+.meerknop { justify-self: start; font: inherit; font-weight: 600; background: var(--vlak); color: var(--inkt); border: 2px solid var(--inkt); border-radius: 6px; padding: 10px 18px; cursor: pointer }
+.geenres { color: var(--zacht) }
+
+.uitlegpagina { gap: 30px; max-width: 70ch; padding-top: 8px }
+.uitlegpagina h1 { font-family: var(--kop); font-weight: 500; font-size: clamp(2rem, 6vw, 2.75rem); line-height: 1.08; letter-spacing: -.02em }
+.uitlegpagina .lead { font-size: 1.1rem } .uitlegpagina section { display: grid; gap: 10px }
+.uitlegpagina h2 { font-size: 1.2rem; font-weight: 700 }
+.etiketten { list-style: none; padding: 0; gap: 0; border-top: 1px solid var(--lijn) }
+.etiketten li { display: grid; grid-template-columns: 1fr auto; gap: 6px 12px; padding: 12px 0; border-bottom: 1px solid var(--lijn); justify-items: start }
+.etiketten .eu { grid-column: 1 / -1; font-size: .95rem } .etiketten .en { grid-row: 1; grid-column: 2; font-family: var(--mono); font-variant-numeric: tabular-nums; color: var(--zacht) }
+.tijd { list-style: none; padding: 0 } .terug { font-weight: 600 }
+.voet { border-top: 1px solid var(--lijn); padding-top: 14px; font-size: .85rem; color: var(--zacht); display: grid; gap: 4px }
+@media (max-width: 640px) { .tegels { grid-template-columns: 1fr } .alles .rechts { margin-left: 0; width: 100%; display: grid; grid-template-columns: 1fr 1fr } .alles select { width: 100% } .zoekform button { padding: 0 16px } .wrap { gap: 28px } main { gap: 30px } }
+@media (prefers-reduced-motion: no-preference) { .kaart, .tegel { transition: border-color .15s } .kaart:hover { border-color: var(--zacht) } }
+</style></head><body>
+<div class="wrap">
+<header class="top"><a class="merk" href="#">Kamermonitor</a><span class="proef">open proef</span><nav><a href="#hoe-werkt-dit">Hoe werkt dit?</a></nav></header>
+<main id="start">
+<section class="held">
+  <h1>Wat beloofde de regering aan de Tweede Kamer, en <mark>welke brief ging erover?</mark></h1>
+  <p class="sub">Zoek in 877 toezeggingen van ministers en staatssecretarissen, uit debatten van juni tot en met november 2026.</p>
+  <form class="zoekform" id="zoekform" role="search"><label class="vh" for="zoek">Zoek een belofte</label>
+    <input id="zoek" type="search" placeholder="Onderwerp, naam of nummer" autocomplete="off" enterkeyhint="search"><button type="submit">Zoek</button></form>
+  <p class="probeer">Probeer: <button type="button" data-q="Schiphol">Schiphol</button><button type="button" data-q="stikstof">stikstof</button><button type="button" data-q="politie">politie</button></p>
+</section>
+<section class="vb" id="vb" aria-labelledby="vbkop">
+  <div class="kopregel"><h2 id="vbkop">Drie voorbeelden</h2><span class="rechts"><button type="button" class="tekstknop" id="andere" hidden>Toon drie andere</button></span></div>
+  <div class="tegels" id="tegels" data-etiketten="verwijst|planning|geen brief gevonden"><a class="tegel" href="#TZ202610-059"><span class="chip rel-0">Brief verwijst ernaar</span><span class="twat">De Kamer wordt geïnformeerd in hoeverre fossiele investeringen onderdeel zijn van Global Gateway.</span><span class="tuit">Een brief, bijlage of beslisnota noemt deze belofte uitdrukkelijk.</span><span class="tmeta">1 okt 2026 · bekijk de kaart</span></a><a class="tegel" href="#TZ202609-010"><span class="chip rel-2">Planning gemeld</span><span class="twat">De minister van LVVN zegt toe Kamer voor het einde van 2026 te informeren over de evaluatie van de bossenstrategie.</span><span class="tuit">Een bron meldt dat eraan gewerkt wordt, of wanneer het beloofde komt.</span><span class="tmeta">3 sep 2026 · bekijk de kaart</span></a><a class="tegel" href="#TZ202611-059"><span class="chip rel-5">Geen brief gevonden</span><span class="twat">De minister komt in het eerste halfjaarbericht politie 2027 terug op de vragen over de DKDB.</span><span class="tuit">Niets gevonden in de doorzochte brieven. Dat betekent niet dat de belofte niet is nagekomen.</span><span class="tmeta">10 nov 2026 · bekijk de kaart</span></a></div>
+</section>
+<section class="alles" id="alles" aria-labelledby="lijstkop">
+  <div class="kopregel"><h2 id="lijstkop">Alle beloften</h2><span id="tel" role="status">877 beloften, nieuwste debatten eerst</span>
+    <button type="button" class="tekstknop" id="wis" hidden>Toon alles</button>
+    <span class="rechts"><label class="vh" for="etiket">Etiket</label><select id="etiket" disabled><option value="">Alle etiketten</option><option value="verwijst">Brief verwijst ernaar (167)</option><option value="geleverd zonder verwijzing">Geleverd zonder verwijzing (3)</option><option value="planning">Planning gemeld (38)</option><option value="zelfde onderwerp">Hetzelfde onderwerp (90)</option><option value="onzeker">Onzeker (31)</option><option value="geen brief gevonden">Geen brief gevonden (548)</option></select>
+    <label class="vh" for="maand">Maand van het debat</label><select id="maand" disabled><option value="">Alle maanden</option></select></span></div>
+  <div class="lijst" id="lijst" data-totaal="877"><article class="kaart" id="TZ202611-097"><details><summary><span class="rij1"><span class="chip rel-5">Geen brief gevonden</span><span class="reg">Volgens de Kamer: openstaand</span></span><span class="wat">Gaat in gesprek met de minister over de procesregie wat betreft gesloten gemeenschappen en sektes en komt hier per brief op terug</span><span class="meta"><span class="nr">TZ202611-097</span> · 12 nov 2026 · Commissiedebat: Slachtofferbeleid</span></summary><div class="body"><p class="klein">Bewindspersoon: Bruggen, K.T. van (Justitie en Veiligheid). <a href="https://www.tweedekamer.nl/kamerstukken/toezeggingen/detail?id=TZ202611-097">Bekijk de toezegging in het register van de Kamer</a></p><section class="sec" data-sec="Gevonden in de bronnen"><h4>Gevonden in de bronnen</h4><p>Niets gevonden in de doorzochte brieven. Dat betekent niet dat de belofte niet is nagekomen.</p><details class="uitleg"><summary>Wat betekent dit etiket?</summary><p>In de doorzochte brieven is niets gevonden dat bij deze toezegging hoort. Dat betekent niet dat de toezegging niet is nagekomen: de brief kan buiten de doorzochte stukken liggen, of de monitor heeft hem gemist.</p><p>Doorzocht: brieven van de regering vanaf 1 juli 2026 tot en met 16 november 2026, van de 11 ministeries die in deze periode een toezegging deden, met alle bijlagen en beslisnota&#x27;s (4.085 documenten).</p></details></section><section class="sec" data-sec="Planning"><h4>Planning</h4><p class="leeg">Geen planning gevonden.</p></section><section class="sec" data-sec="Register"><h4>Register</h4><p><b>Openstaand</b> volgens het toezeggingenregister van de Kamer, stand van 16 november 2026.</p></section><section class="sec" data-sec="Hoe zeker"><h4>Hoe zeker</h4><p class="leeg">Geen koppeling, dus niets te bevestigen.</p></section></div></details></article><article class="kaart" id="TZ202611-096"><details><summary><span class="rij1"><span class="chip rel-5">Geen brief gevonden</span><span class="reg">Volgens de Kamer: openstaand</span></span><span class="wat">Gaat in gesprek wat betreft letselschade en komt hier zo snel mogelijk op terug, zodra er meer bekendheid over is en voor de voortgangsbrief</span><span class="meta"><span class="nr">TZ202611-096</span> · 12 nov 2026 · Commissiedebat: Slachtofferbeleid</span></summary><div class="body"><p class="klein">Bewindspersoon: Bruggen, K.T. van (Justitie en Veiligheid). <a href="https://www.tweedekamer.nl/kamerstukken/toezeggingen/detail?id=TZ202611-096">Bekijk de toezegging in het register van de Kamer</a></p><section class="sec" data-sec="Gevonden in de bronnen"><h4>Gevonden in de bronnen</h4><p>Niets gevonden in de doorzochte brieven. Dat betekent niet dat de belofte niet is nagekomen.</p><details class="uitleg"><summary>Wat betekent dit etiket?</summary><p>In de doorzochte brieven is niets gevonden dat bij deze toezegging hoort. Dat betekent niet dat de toezegging niet is nagekomen: de brief kan buiten de doorzochte stukken liggen, of de monitor heeft hem gemist.</p><p>Doorzocht: brieven van de regering vanaf 1 juli 2026 tot en met 16 november 2026, van de 11 ministeries die in deze periode een toezegging deden, met alle bijlagen en beslisnota&#x27;s (4.085 documenten).</p></details></section><section class="sec" data-sec="Planning"><h4>Planning</h4><p class="leeg">Geen planning gevonden.</p></section><section class="sec" data-sec="Register"><h4>Register</h4><p><b>Openstaand</b> volgens het toezeggingenregister van de Kamer, stand van 16 november 2026.</p></section><section class="sec" data-sec="Hoe zeker"><h4>Hoe zeker</h4><p class="leeg">Geen koppeling, dus niets te bevestigen.</p></section></div></details></article><article class="kaart" id="TZ202611-095"><details><summary><span class="rij1"><span class="chip rel-5">Geen brief gevonden</span><span class="reg">Volgens de Kamer: openstaand</span></span><span class="wat">De staatssecretaris van Justitie en Veiligheid komt in het tweede kwartaal van 2027 terug op de mogelijkheden voor een leerstoel en concrete stappen voor collectieve vorderingen</span><span class="meta"><span class="nr">TZ202611-095</span> · 12 nov 2026 · Commissiedebat: Slachtofferbeleid</span></summary><div class="body"><p class="klein">Bewindspersoon: Bruggen, K.T. van (Justitie en Veiligheid). <a href="https://www.tweedekamer.nl/kamerstukken/toezeggingen/detail?id=TZ202611-095">Bekijk de toezegging in het register van de Kamer</a></p><section class="sec" data-sec="Gevonden in de bronnen"><h4>Gevonden in de bronnen</h4><p>Niets gevonden in de doorzochte brieven. Dat betekent niet dat de belofte niet is nagekomen.</p><details class="uitleg"><summary>Wat betekent dit etiket?</summary><p>In de doorzochte brieven is niets gevonden dat bij deze toezegging hoort. Dat betekent niet dat de toezegging niet is nagekomen: de brief kan buiten de doorzochte stukken liggen, of de monitor heeft hem gemist.</p><p>Doorzocht: brieven van de regering vanaf 1 juli 2026 tot en met 16 november 2026, van de 11 ministeries die in deze periode een toezegging deden, met alle bijlagen en beslisnota&#x27;s (4.085 documenten).</p></details></section><section class="sec" data-sec="Planning"><h4>Planning</h4><p class="leeg">Geen planning gevonden.</p></section><section class="sec" data-sec="Register"><h4>Register</h4><p><b>Openstaand</b> volgens het toezeggingenregister van de Kamer, stand van 16 november 2026.</p></section><section class="sec" data-sec="Hoe zeker"><h4>Hoe zeker</h4><p class="leeg">Geen koppeling, dus niets te bevestigen.</p></section></div></details></article><article class="kaart" id="TZ202611-094"><details><summary><span class="rij1"><span class="chip rel-5">Geen brief gevonden</span><span class="reg">Volgens de Kamer: openstaand</span></span><span class="wat">De staatssecretaris van Justitie en Veiligheid gaat in gesprek met de minister van Justitie en Veiligheid en met het OM over het al dan niet terugbrengen van de inkeerregeling voor het verlaten van een verkeersongeval van 12 naar 6 uur en komt hier in het tweede kwartaal van 2027 op terug.</span><span class="meta"><span class="nr">TZ202611-094</span> · 12 nov 2026 · Commissiedebat: Slachtofferbeleid</span></summary><div class="body"><p class="klein">Bewindspersoon: Bruggen, K.T. van (Justitie en Veiligheid). <a href="https://www.tweedekamer.nl/kamerstukken/toezeggingen/detail?id=TZ202611-094">Bekijk de toezegging in het register van de Kamer</a></p><section class="sec" data-sec="Gevonden in de bronnen"><h4>Gevonden in de bronnen</h4><p>Niets gevonden in de doorzochte brieven. Dat betekent niet dat de belofte niet is nagekomen.</p><details class="uitleg"><summary>Wat betekent dit etiket?</summary><p>In de doorzochte brieven is niets gevonden dat bij deze toezegging hoort. Dat betekent niet dat de toezegging niet is nagekomen: de brief kan buiten de doorzochte stukken liggen, of de monitor heeft hem gemist.</p><p>Doorzocht: brieven van de regering vanaf 1 juli 2026 tot en met 16 november 2026, van de 11 ministeries die in deze periode een toezegging deden, met alle bijlagen en beslisnota&#x27;s (4.085 documenten).</p></details></section><section class="sec" data-sec="Planning"><h4>Planning</h4><p class="leeg">Geen planning gevonden.</p></section><section class="sec" data-sec="Register"><h4>Register</h4><p><b>Openstaand</b> volgens het toezeggingenregister van de Kamer, stand van 16 november 2026.</p></section><section class="sec" data-sec="Hoe zeker"><h4>Hoe zeker</h4><p class="leeg">Geen koppeling, dus niets te bevestigen.</p></section></div></details></article><article class="kaart" id="TZ202611-093"><details><summary><span class="rij1"><span class="chip rel-5">Geen brief gevonden</span><span class="reg">Volgens de Kamer: openstaand</span></span><span class="wat">De staatssecretaris van Justitie en Veiligheid gaat op korte termijn in gesprek met de desbetreffende partijen, waaronder Slachtofferhulp Nederland, over de onevenredige behandeling van slachtoffers van online seksueel misbruik.</span><span class="meta"><span class="nr">TZ202611-093</span> · 12 nov 2026 · Commissiedebat: Slachtofferbeleid</span></summary><div class="body"><p class="klein">Bewindspersoon: Bruggen, K.T. van (Justitie en Veiligheid). <a href="https://www.tweedekamer.nl/kamerstukken/toezeggingen/detail?id=TZ202611-093">Bekijk de toezegging in het register van de Kamer</a></p><section class="sec" data-sec="Gevonden in de bronnen"><h4>Gevonden in de bronnen</h4><p>Niets gevonden in de doorzochte brieven. Dat betekent niet dat de belofte niet is nagekomen.</p><details class="uitleg"><summary>Wat betekent dit etiket?</summary><p>In de doorzochte brieven is niets gevonden dat bij deze toezegging hoort. Dat betekent niet dat de toezegging niet is nagekomen: de brief kan buiten de doorzochte stukken liggen, of de monitor heeft hem gemist.</p><p>Doorzocht: brieven van de regering vanaf 1 juli 2026 tot en met 16 november 2026, van de 11 ministeries die in deze periode een toezegging deden, met alle bijlagen en beslisnota&#x27;s (4.085 documenten).</p></details></section><section class="sec" data-sec="Planning"><h4>Planning</h4><p class="leeg">Geen planning gevonden.</p></section><section class="sec" data-sec="Register"><h4>Register</h4><p><b>Openstaand</b> volgens het toezeggingenregister van de Kamer, stand van 16 november 2026.</p></section><section class="sec" data-sec="Hoe zeker"><h4>Hoe zeker</h4><p class="leeg">Geen koppeling, dus niets te bevestigen.</p></section></div></details></article><article class="kaart" id="TZ202611-092"><details><summary><span class="rij1"><span class="chip rel-5">Geen brief gevonden</span><span class="reg">Volgens de Kamer: openstaand</span></span><span class="wat">De staatssecretaris van Justitie en Veiligheid gaat onderzoek doen naar het erkennen van incest-slachtoffers die opgroeien in een toxische omgeving als directe slachtoffers en komt in de voortgangsbrief Slachtofferbeleid in het tweede kwartaal van 2027 terug op hoe zij dit voor zich ziet</span><span class="meta"><span class="nr">TZ202611-092</span> · 12 nov 2026 · Commissiedebat: Slachtofferbeleid</span></summary><div class="body"><p class="klein">Bewindspersoon: Bruggen, K.T. van (Justitie en Veiligheid). <a href="https://www.tweedekamer.nl/kamerstukken/toezeggingen/detail?id=TZ202611-092">Bekijk de toezegging in het register van de Kamer</a></p><section class="sec" data-sec="Gevonden in de bronnen"><h4>Gevonden in de bronnen</h4><p>Niets gevonden in de doorzochte brieven. Dat betekent niet dat de belofte niet is nagekomen.</p><details class="uitleg"><summary>Wat betekent dit etiket?</summary><p>In de doorzochte brieven is niets gevonden dat bij deze toezegging hoort. Dat betekent niet dat de toezegging niet is nagekomen: de brief kan buiten de doorzochte stukken liggen, of de monitor heeft hem gemist.</p><p>Doorzocht: brieven van de regering vanaf 1 juli 2026 tot en met 16 november 2026, van de 11 ministeries die in deze periode een toezegging deden, met alle bijlagen en beslisnota&#x27;s (4.085 documenten).</p></details></section><section class="sec" data-sec="Planning"><h4>Planning</h4><p class="leeg">Geen planning gevonden.</p></section><section class="sec" data-sec="Register"><h4>Register</h4><p><b>Openstaand</b> volgens het toezeggingenregister van de Kamer, stand van 16 november 2026.</p></section><section class="sec" data-sec="Hoe zeker"><h4>Hoe zeker</h4><p class="leeg">Geen koppeling, dus niets te bevestigen.</p></section></div></details></article><article class="kaart" id="TZ202611-091"><details><summary><span class="rij1"><span class="chip rel-5">Geen brief gevonden</span><span class="reg">Volgens de Kamer: openstaand</span></span><span class="wat">De staatssecretaris van Justitie en Veiligheid stuurt in het tweede kwartaal van 2027 een voortgangsbrief Slachtofferbeleid en gaat in deze brief in op: o De openbaarheid in relatie tot het strafproces en op de vragen die er nog liggen naar aanleiding van de motie van het CDA o De duidelijkheid voor slachtoffers over welke hulp en expertise er in elke regio wordt aangeboden. o De aanbevelingen met betrekking tot het WODC-onderzoek naar de langetermijngevolgen van de schoolgijzeling in Bovensmilde</span><span class="meta"><span class="nr">TZ202611-091</span> · 12 nov 2026 · Commissiedebat: Slachtofferbeleid</span></summary><div class="body"><p class="klein">Bewindspersoon: Bruggen, K.T. van (Justitie en Veiligheid). <a href="https://www.tweedekamer.nl/kamerstukken/toezeggingen/detail?id=TZ202611-091">Bekijk de toezegging in het register van de Kamer</a></p><section class="sec" data-sec="Gevonden in de bronnen"><h4>Gevonden in de bronnen</h4><p>Niets gevonden in de doorzochte brieven. Dat betekent niet dat de belofte niet is nagekomen.</p><details class="uitleg"><summary>Wat betekent dit etiket?</summary><p>In de doorzochte brieven is niets gevonden dat bij deze toezegging hoort. Dat betekent niet dat de toezegging niet is nagekomen: de brief kan buiten de doorzochte stukken liggen, of de monitor heeft hem gemist.</p><p>Doorzocht: brieven van de regering vanaf 1 juli 2026 tot en met 16 november 2026, van de 11 ministeries die in deze periode een toezegging deden, met alle bijlagen en beslisnota&#x27;s (4.085 documenten).</p></details></section><section class="sec" data-sec="Planning"><h4>Planning</h4><p class="leeg">Geen planning gevonden.</p></section><section class="sec" data-sec="Register"><h4>Register</h4><p><b>Openstaand</b> volgens het toezeggingenregister van de Kamer, stand van 16 november 2026.</p></section><section class="sec" data-sec="Hoe zeker"><h4>Hoe zeker</h4><p class="leeg">Geen koppeling, dus niets te bevestigen.</p></section></div></details></article><article class="kaart" id="TZ202611-090"><details><summary><span class="rij1"><span class="chip rel-5">Geen brief gevonden</span><span class="reg">Volgens de Kamer: openstaand</span></span><span class="wat">De staatssecretaris van Justitie en Veiligheid deelt het verbeterde formulier voor een verzoek tot schadevergoeding medio 2027 met de Kamer.</span><span class="meta"><span class="nr">TZ202611-090</span> · 12 nov 2026 · Commissiedebat: Slachtofferbeleid</span></summary><div class="body"><p class="klein">Bewindspersoon: Bruggen, K.T. van (Justitie en Veiligheid). <a href="https://www.tweedekamer.nl/kamerstukken/toezeggingen/detail?id=TZ202611-090">Bekijk de toezegging in het register van de Kamer</a></p><section class="sec" data-sec="Gevonden in de bronnen"><h4>Gevonden in de bronnen</h4><p>Niets gevonden in de doorzochte brieven. Dat betekent niet dat de belofte niet is nagekomen.</p><details class="uitleg"><summary>Wat betekent dit etiket?</summary><p>In de doorzochte brieven is niets gevonden dat bij deze toezegging hoort. Dat betekent niet dat de toezegging niet is nagekomen: de brief kan buiten de doorzochte stukken liggen, of de monitor heeft hem gemist.</p><p>Doorzocht: brieven van de regering vanaf 1 juli 2026 tot en met 16 november 2026, van de 11 ministeries die in deze periode een toezegging deden, met alle bijlagen en beslisnota&#x27;s (4.085 documenten).</p></details></section><section class="sec" data-sec="Planning"><h4>Planning</h4><p class="leeg">Geen planning gevonden.</p></section><section class="sec" data-sec="Register"><h4>Register</h4><p><b>Openstaand</b> volgens het toezeggingenregister van de Kamer, stand van 16 november 2026.</p></section><section class="sec" data-sec="Hoe zeker"><h4>Hoe zeker</h4><p class="leeg">Geen koppeling, dus niets te bevestigen.</p></section></div></details></article><article class="kaart" id="TZ202611-109"><details><summary><span class="rij1"><span class="chip rel-5">Geen brief gevonden</span><span class="reg">Volgens de Kamer: openstaand</span></span><span class="wat">De minister van EZK zal, samen met de minister voor BHO, de procedure voor de exportcontroles versnellen, bijvoorbeeld bij herhaalleveringen waarbij het risico niet is veranderd.</span><span class="meta"><span class="nr">TZ202611-109</span> · 11 nov 2026 · Commissiedebat: Economische veiligheid en strategische autonomie</span></summary><div class="body"><p class="klein">Bewindspersoon: Herbert, H.G (Economische Zaken en Klimaat). <a href="https://www.tweedekamer.nl/kamerstukken/toezeggingen/detail?id=TZ202611-109">Bekijk de toezegging in het register van de Kamer</a></p><section class="sec" data-sec="Gevonden in de bronnen"><h4>Gevonden in de bronnen</h4><p>Niets gevonden in de doorzochte brieven. Dat betekent niet dat de belofte niet is nagekomen.</p><details class="uitleg"><summary>Wat betekent dit etiket?</summary><p>In de doorzochte brieven is niets gevonden dat bij deze toezegging hoort. Dat betekent niet dat de toezegging niet is nagekomen: de brief kan buiten de doorzochte stukken liggen, of de monitor heeft hem gemist.</p><p>Doorzocht: brieven van de regering vanaf 1 juli 2026 tot en met 16 november 2026, van de 11 ministeries die in deze periode een toezegging deden, met alle bijlagen en beslisnota&#x27;s (4.085 documenten).</p></details></section><section class="sec" data-sec="Planning"><h4>Planning</h4><p class="leeg">Geen planning gevonden.</p></section><section class="sec" data-sec="Register"><h4>Register</h4><p><b>Openstaand</b> volgens het toezeggingenregister van de Kamer, stand van 16 november 2026.</p></section><section class="sec" data-sec="Hoe zeker"><h4>Hoe zeker</h4><p class="leeg">Geen koppeling, dus niets te bevestigen.</p></section></div></details></article><article class="kaart" id="TZ202611-102"><details><summary><span class="rij1"><span class="chip rel-5">Geen brief gevonden</span><span class="reg">Volgens de Kamer: openstaand</span></span><span class="wat">De staatssecretaris komt voor het kerstreces samen met de minister van Justitie en Veiligheid met een reactie op de aanbevelingen van het WODC-rapport over selectiviteit in de strafrechtketen.</span><span class="meta"><span class="nr">TZ202611-102</span> · 11 nov 2026 · Commissiedebat: Rechtspraak</span></summary><div class="body"><p class="klein">Bewindspersoon: Bruggen, K.T. van (Justitie en Veiligheid). <a href="https://www.tweedekamer.nl/kamerstukken/toezeggingen/detail?id=TZ202611-102">Bekijk de toezegging in het register van de Kamer</a></p><section class="sec" data-sec="Gevonden in de bronnen"><h4>Gevonden in de bronnen</h4><p>Niets gevonden in de doorzochte brieven. Dat betekent niet dat de belofte niet is nagekomen.</p><details class="uitleg"><summary>Wat betekent dit etiket?</summary><p>In de doorzochte brieven is niets gevonden dat bij deze toezegging hoort. Dat betekent niet dat de toezegging niet is nagekomen: de brief kan buiten de doorzochte stukken liggen, of de monitor heeft hem gemist.</p><p>Doorzocht: brieven van de regering vanaf 1 juli 2026 tot en met 16 november 2026, van de 11 ministeries die in deze periode een toezegging deden, met alle bijlagen en beslisnota&#x27;s (4.085 documenten).</p></details></section><section class="sec" data-sec="Planning"><h4>Planning</h4><p class="leeg">Geen planning gevonden.</p></section><section class="sec" data-sec="Register"><h4>Register</h4><p><b>Openstaand</b> volgens het toezeggingenregister van de Kamer, stand van 16 november 2026.</p></section><section class="sec" data-sec="Hoe zeker"><h4>Hoe zeker</h4><p class="leeg">Geen koppeling, dus niets te bevestigen.</p></section></div></details></article></div>
+  <p class="geenres" id="geenres" hidden>Geen belofte gevonden. Probeer een ander woord, of een deel van het woord.</p>
+  <button type="button" class="meerknop" id="meer" hidden>Toon meer</button>
+</section>
+</main>
+<main id="hoe-werkt-dit" class="uitlegpagina" hidden>
+<h1>Hoe werkt dit?</h1>
+<p class="lead">Ministers en staatssecretarissen beloven in debatten van alles: een brief, een onderzoek, een antwoord. De Kamer houdt die beloften bij in
+haar toezeggingenregister. De Kamermonitor legt elke belofte naast de brieven die de regering daarna stuurde en laat zien welke brief erover gaat,
+met de zin uit die brief erbij.</p>
+<section><h2>Zes etiketten</h2>
+<p>Elke belofte krijgt één etiket. Het zegt wat de monitor in de brieven vond, niet of de belofte is nagekomen. Achter elk etiket staat het aantal beloften.</p>
+<ul class="etiketten"><li><span class="chip rel-0">Brief verwijst ernaar</span><span class="eu">Een brief, bijlage of beslisnota noemt deze toezegging uitdrukkelijk: met haar nummer, of met het debat en het onderwerp. Of het stuk alles levert wat beloofd is, beoordeelt de monitor niet.</span><span class="en">167</span></li><li><span class="chip rel-1">Geleverd zonder verwijzing</span><span class="eu">Een stuk lijkt te leveren wat beloofd is, maar noemt de toezegging zelf niet. Dit is een lezing van de inhoud, geen verwijzing die code kan aanwijzen.</span><span class="en">3</span></li><li><span class="chip rel-2">Planning gemeld</span><span class="eu">Een bron meldt dat er nog aan gewerkt wordt, of wanneer of in welk stuk het toegezegde komt. Het beloofde stuk zelf is nog niet gevonden.</span><span class="en">38</span></li><li><span class="chip rel-3">Hetzelfde onderwerp</span><span class="eu">Een brief gaat over hetzelfde onderwerp, maar zegt niet dat hij over deze toezegging gaat. Dat kan de levering zijn, of iets anders.</span><span class="en">90</span></li><li><span class="chip rel-4">Onzeker</span><span class="eu">Er was een brief gevonden, maar bij nalezen wees de zin naar iets anders. De monitor toont die zin daarom niet.</span><span class="en">31</span></li><li><span class="chip rel-5">Geen brief gevonden</span><span class="eu">In de doorzochte brieven is niets gevonden dat bij deze toezegging hoort. Dat betekent niet dat de toezegging niet is nagekomen: de brief kan buiten de doorzochte stukken liggen, of de monitor heeft hem gemist.</span><span class="en">548</span></li></ul></section>
+<section><h2>Wat de monitor niet zegt</h2><ul>
+<li>Of een belofte is nagekomen. De monitor toont verbanden, geen oordeel over levering.</li>
+<li>«Geen brief gevonden» betekent niet dat een belofte niet is nagekomen. Brieven leveren vaak zonder de belofte te noemen, en de monitor mist er soms een.</li>
+<li>Hoe een minister of ministerie het doet. Elke belofte krijgt hetzelfde sjabloon, en de monitor telt niet per persoon of ministerie.</li></ul></section>
+<section><h2>Een kaart lezen</h2>
+<p>Elke kaart heeft dezelfde vier onderdelen, voor elke bewindspersoon en elk ministerie.</p><ul>
+<li><b>Gevonden in de bronnen:</b> welke brief over de belofte gaat, met de zin letterlijk en een link naar het stuk.</li>
+<li><b>Planning:</b> wat een bron zegt over wanneer of in welk stuk het beloofde komt. De monitor rekent geen termijnen uit.</li>
+<li><b>Register:</b> de status die de Kamer zelf bijhoudt en de brief die zij zelf koppelt. De monitor verandert die niet.</li>
+<li><b>Hoe zeker:</b> hoe de koppeling tot stand kwam, of een mens haar naliep, en elke correctie.</li></ul>
+<p>«Brief verwijst ernaar» is smaller dan «afgedaan». Het register noemt een belofte afgedaan als de Kamer vindt dat ze is nagekomen. De monitor zegt alleen
+dat een brief de belofte uitdrukkelijk noemt. Een brief kan de belofte noemen zonder haar helemaal na te komen, en haar nakomen zonder haar te noemen.</p></section>
+<section><h2>Zo komt een koppeling tot stand</h2><ol>
+<li>Code zoekt per belofte de brieven die erbij kunnen horen: een brief die het toezeggingsnummer noemt, naar het debat verwijst of over hetzelfde onderwerp gaat.</li>
+<li>Een AI-model stelt een koppeling voor.</li>
+<li>Een tweede controle beoordeelt die zonder het eerste antwoord te zien. Een aparte stap leest na of de zin echt over deze belofte gaat.</li>
+<li>Code controleert dat elk citaat letterlijk in het document staat.</li></ol>
+<p>De stap die een koppeling voorstelt, is nooit de stap die haar bevestigt.</p></section>
+<section><h2>Hoe zeker is het</h2><ul>
+<li>Elke geciteerde zin staat letterlijk in het genoemde document. Code controleert dat.</li>
+<li>In een steekproef van december (beloften uit juli tot en met september) las een mens 14 willekeurige koppelingen na: alle 14 klopten.
+Bij 10 keer «geen brief gevonden» vond hij één brief die de monitor had gemist (die fout is hersteld) en twijfelde hij bij één.</li>
+<li>Op elke kaart staat bij «Hoe zeker» hoe de koppeling tot stand kwam.</li></ul></section>
+<section><h2>Wat is doorzocht</h2>
+<p><b>Welke beloften.</b> Alle 877 toezeggingen in het register uit debatten van juni tot en met november 2026, voor alle ministeries. Augustus was reces.</p>
+<p><b>Welke brieven.</b> Voor beloften uit juni: brieven van de regering van alle ministeries van 21 mei tot en met 16 oktober 2026, met beslisnota&#x27;s en een deel van de bijlagen; voor het thema Digitale overheid, AI en privacy ook de brieven tot en met 2 november 2026, met alle bijlagen. Voor beloften vanaf juli: brieven van de regering vanaf 1 juli 2026 tot en met 16 november 2026, van de 11 ministeries die in deze periode een toezegging deden, met alle bijlagen en beslisnota&#x27;s (4.085 documenten).</p>
+<p><b>Wat ontbreekt.</b> Antwoorden op Kamervragen, verslagen van schriftelijk overleg, wetsvoorstellen en debatverslagen zitten niet in de vergelijking.
+Volgens het register gaat het om een paar procent van de stukken waarmee beloften worden afgedaan. Brieven na 16 november 2026 zijn nog niet doorzocht,
+dus beloften uit november hebben weinig kans gehad.</p></section>
+<section><h2>Correcties</h2>
+<p>Als de monitor een etiket verandert omdat een controle iets vond, staat dat hier en op de kaart zelf.</p>
+<ul class="tijd"><li><span class="dat">13 december 2026</span> Een stand-van-zakenlijst van het ministerie noemt deze toezegging met de status «onderhanden». Dat is geen levering; het etiket is nu «Planning gemeld». Eerder «Brief verwijst ernaar», nu «Planning gemeld». Het gaat om <a href="#TZ202607-047">TZ202607-047</a>, <a href="#TZ202609-012">TZ202609-012</a>, <a href="#TZ202609-013">TZ202609-013</a>, <a href="#TZ202609-014">TZ202609-014</a>, <a href="#TZ202609-039">TZ202609-039</a>, <a href="#TZ202609-040">TZ202609-040</a>, <a href="#TZ202609-041">TZ202609-041</a>.</li><li><span class="dat">12 december 2026</span> Een nalezing van de hele brief, op verzoek van de maker, gaf een ander etiket. Eerder «Hetzelfde onderwerp», nu «Geleverd zonder verwijzing». Het gaat om <a href="#TZ202606-087">TZ202606-087</a>, <a href="#TZ202606-142">TZ202606-142</a>, <a href="#TZ202606-159">TZ202606-159</a>.</li><li><span class="dat">12 december 2026</span> Een nalezing van de hele brief, op verzoek van de maker, gaf een ander etiket. Eerder «Hetzelfde onderwerp», nu «Planning gemeld». Het gaat om <a href="#TZ202606-123">TZ202606-123</a>.</li></ul></section>
+<section><h2>Wie maakt dit</h2>
+<p>Eén persoon, als open en gratis proef, zonder bedrijf erachter. Dit is geen uitgave van de Tweede Kamer. De gegevens komen uit de open data van de Kamer.
+De werkwijze is openbaar en de proef kan stoppen.</p>
+<p>De drie voorbeelden op de startpagina kiest code: per etiket de nieuwste belofte met een korte tekst. Met «Toon drie andere» wisselen ze willekeurig.</p>
+<p>Deze pagina plaatst geen cookies en laadt geen onderdelen van andere partijen.</p>
+<p class="klein">Stand van de gegevens: 16 november 2026.</p></section>
+<p><a class="terug" href="#">Terug naar de beloften</a></p>
+</main>
+<footer class="voet"><p>Kamermonitor, versie 1. Een open proef van één maker. Geen uitgave van de Tweede Kamer. Gemaakt uit de open data van de Kamer.</p>
+<p>Brieven doorzocht tot en met 16 november 2026. <a href="#hoe-werkt-dit">Hoe werkt dit?</a></p></footer>
+</div>
+<script>
+(function () {
+  var $ = function (i) { return document.getElementById(i); };
+  var start = $('start'), uitleg = $('hoe-werkt-dit'), lijst = $('lijst'), zoek = $('zoek'), etiket = $('etiket'), maand = $('maand'), tel = $('tel'),
+      meer = $('meer'), geen = $('geenres'), tegels = $('tegels'), andere = $('andere'), vb = $('vb'), wis = $('wis'), alles = $('alles');
+  var DATA = null, OP = {}, STAP = 25, zicht = STAP, wacht = null, TOTAAL = +lijst.dataset.totaal;
+  var MAAND = ['januari', 'februari', 'maart', 'april', 'mei', 'juni', 'juli', 'augustus', 'september', 'oktober', 'november', 'december'];
+  function norm(s) { return (s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/(tz[0-9]{6})-([0-9]+)/g, '$1n$2').replace(/[^a-z0-9]+/g, ' ').trim(); }
+  function vul(d, r) { if (!d.dataset.vol) { d.lastChild.innerHTML = r.lijf; d.dataset.vol = '1'; } }
+  function kaart(r) {
+    var a = document.createElement('article'); a.className = 'kaart'; a.id = r.n;
+    a.innerHTML = '<details><summary>' + r.kop + '</summary><div class="body"></div></details>';
+    var d = a.firstChild; d.addEventListener('toggle', function () { if (d.open) vul(d, r); });
+    return a;
+  }
+  function actief() { return !!(norm(zoek.value) || etiket.value || maand.value); }
+  function toon() {
+    if (!DATA) return;
+    var t = norm(zoek.value), termen = t ? t.split(' ') : [], e = etiket.value, m = maand.value;
+    var hits = DATA.filter(function (r) {
+      if (e && r.rel !== e) return false;
+      if (m && r.d.slice(0, 7) !== m) return false;
+      for (var i = 0; i < termen.length; i++) { var w = termen[i]; if (r.z.indexOf(w.length <= 3 ? ' ' + w + ' ' : w) < 0) return false; }
+      return true;
+    });
+    lijst.textContent = '';
+    hits.slice(0, zicht).forEach(function (r) { lijst.appendChild(kaart(r)); });
+    var rest = hits.length - zicht;
+    meer.hidden = rest <= 0; if (rest > 0) meer.textContent = 'Toon nog ' + Math.min(STAP, rest) + ' beloften';
+    geen.hidden = hits.length > 0;
+    var filter = actief();
+    tel.textContent = filter ? hits.length + ' van ' + TOTAAL + ' beloften' : TOTAAL + ' beloften, nieuwste debatten eerst';
+    wis.hidden = !filter; vb.hidden = filter;
+    return hits;
+  }
+  function opnieuw() { zicht = STAP; toon(); }
+  function kies(n) {                       // één belofte tonen, open: het zoekveld krijgt haar nummer
+    if (!DATA) { wacht = n; return; }
+    if (!OP[n]) return;
+    zoek.value = n; etiket.value = ''; maand.value = ''; opnieuw();
+    var k = document.getElementById(n), d = k && k.firstChild; if (d) { vul(d, OP[n]); d.open = true; }
+    alles.scrollIntoView({ block: 'start' });
+  }
+  function adres(h) { try { history.replaceState(null, '', h || (location.pathname + location.search)); } catch (e) {} }
+  function route() {
+    var h = ''; try { h = decodeURIComponent((location.hash || '').slice(1)); } catch (e) {}
+    var u = h === 'hoe-werkt-dit';
+    start.hidden = u; uitleg.hidden = !u;
+    if (u) { window.scrollTo(0, 0); return; }
+    if (/^TZ[0-9]+-[0-9]+$/.test(h)) kies(h);
+  }
+  function tegel(r) { var a = document.createElement('a'); a.className = 'tegel'; a.href = '#' + r.n; a.innerHTML = r.vb; return a; }
+  function andereVoorbeelden() {
+    if (!DATA) return;
+    var nu = {}; Array.prototype.forEach.call(tegels.children, function (a) { nu[a.getAttribute('href').slice(1)] = 1; });
+    var soorten = tegels.dataset.etiketten.split('|'); tegels.textContent = '';
+    soorten.forEach(function (e) {
+      var pool = DATA.filter(function (r) { return r.vb && r.rel === e && !nu[r.n]; });
+      if (!pool.length) pool = DATA.filter(function (r) { return r.vb && r.rel === e; });
+      tegels.appendChild(tegel(pool[Math.floor(Math.random() * pool.length)]));
+    });
+  }
+  tegels.addEventListener('click', function (ev) {
+    var a = ev.target.closest ? ev.target.closest('a.tegel') : null; if (!a || !DATA) return;
+    ev.preventDefault(); var n = a.getAttribute('href').slice(1); adres('#' + n); kies(n);
+  });
+  andere.addEventListener('click', andereVoorbeelden);
+  zoek.addEventListener('input', opnieuw); etiket.addEventListener('change', opnieuw); maand.addEventListener('change', opnieuw);
+  $('zoekform').addEventListener('submit', function (ev) { ev.preventDefault(); opnieuw(); zoek.blur(); alles.scrollIntoView({ block: 'start' }); });
+  Array.prototype.forEach.call(document.querySelectorAll('.probeer button'), function (b) {
+    b.addEventListener('click', function () { zoek.value = b.dataset.q; etiket.value = ''; maand.value = ''; opnieuw(); });
+  });
+  wis.addEventListener('click', function () { zoek.value = ''; etiket.value = ''; maand.value = ''; adres(''); opnieuw(); });
+  meer.addEventListener('click', function () { zicht += STAP; toon(); });
+  window.addEventListener('hashchange', route);
+  route();
+  fetch('beloften.json').then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (d) {
+    DATA = d; d.forEach(function (r) { OP[r.n] = r; });
+    var maanden = {}; d.forEach(function (r) { maanden[r.d.slice(0, 7)] = 1; });
+    Object.keys(maanden).sort().forEach(function (m) { var o = document.createElement('option'); o.value = m; o.textContent = 'Debatten uit ' + MAAND[+m.slice(5) - 1] + ' ' + m.slice(0, 4); maand.appendChild(o); });
+    etiket.disabled = maand.disabled = false; andere.hidden = false;
+    toon(); if (wacht) { var n = wacht; wacht = null; kies(n); }
+  }).catch(function () {
+    tel.textContent = 'Alleen de nieuwste ' + lijst.children.length + ' beloften zijn geladen. Ververs de pagina om alle ' + TOTAAL + ' te zien en te doorzoeken.';
+  });
+})();
+</script>
+</body></html>
