@@ -1,6 +1,6 @@
 # Kamermonitor
 
-Wat beloofde de regering aan de Tweede Kamer, en welke brief ging erover?
+De status van toezeggingen aan de Tweede Kamer, door AI gemonitord en makkelijk opzoekbaar.
 
 Dit is de website van de Kamermonitor: 877 toezeggingen van ministers en staatssecretarissen uit debatten van juni tot en met november 2026, elk naast de brieven van de regering gelegd. Bij een gevonden brief staat de zin letterlijk uit het stuk, met een link naar het document.
 
