@@ -2,7 +2,7 @@
 
 De status van toezeggingen aan de Tweede Kamer, door AI gemonitord en makkelijk opzoekbaar.
 
-Dit is de website van de Kamermonitor: alle toezeggingen van ministers en staatssecretarissen uit debatten vanaf juni 2026 (stand 14 december 2026: 1.085), elk naast de brieven van de regering gelegd. Bij een gevonden brief staat de zin letterlijk uit het stuk, met een link naar het document.
+Dit is de website van de Kamermonitor: alle toezeggingen van ministers en staatssecretarissen uit debatten vanaf juni 2026 (stand 21 december 2026: 1.172), elk naast de brieven van de regering gelegd. Bij een gevonden brief staat de zin letterlijk uit het stuk, met een link naar het document.
 
 - Een open proef van één maker. Geen uitgave van de Tweede Kamer.
 - De gegevens komen uit de open data van de Tweede Kamer.
